@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">EcoTiQ</title>
+  <desc id="desc">Logo EcoTiQ con transporte publico y ticket QR</desc>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <path d="M71 135C103 60 180 28 260 31c83 3 152 44 181 112" fill="none" stroke="#58a936" stroke-width="22" stroke-linecap="round"/>
+  <path d="M79 279c42 49 101 75 176 77 72 1 136-24 180-74" fill="none" stroke="#073856" stroke-width="17" stroke-linecap="round"/>
+
+  <g transform="translate(31 127)">
+    <path d="M13 27c3-17 13-25 31-26h91c18 0 28 9 31 26l-8 100c-2 22-15 34-37 36H47c-25-2-39-15-41-39z" fill="#073856"/>
+    <path d="M26 28h117l-6 22H23z" fill="#ffffff"/>
+    <path d="M20 66h55L52 123H14z" fill="#1a4a66"/>
+    <path d="M83 66h55l-11 57H61z" fill="#123d5a"/>
+    <circle cx="32" cy="145" r="8" fill="#ffffff"/>
+    <circle cx="132" cy="145" r="8" fill="#ffffff"/>
+    <path d="M35 165h91" stroke="#58a936" stroke-width="7" stroke-linecap="round"/>
+    <path d="M78 0 113-42h48" fill="none" stroke="#073856" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="78" cy="0" r="5" fill="#ffffff" stroke="#073856" stroke-width="5"/>
+    <circle cx="161" cy="-42" r="5" fill="#ffffff" stroke="#073856" stroke-width="5"/>
+  </g>
+
+  <g transform="translate(306 143)">
+    <path d="M4 37c4-18 17-27 38-27h107c22 0 35 11 39 33l10 78c-5 26-23 42-52 48H44C20 163 6 148 2 124z" fill="#58a936"/>
+    <path d="M24 47h55l-16 64H11z" fill="#1a4a66"/>
+    <path d="M94 47h74l12 57c-21 12-50 16-86 12z" fill="#123d5a"/>
+    <circle cx="33" cy="149" r="8" fill="#ffffff"/>
+    <circle cx="164" cy="144" r="8" fill="#ffffff"/>
+    <path d="M3 122c42 14 103 14 194-1" fill="none" stroke="#073856" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(162 171)">
+    <rect x="0" y="0" width="184" height="203" rx="25" fill="#ffffff" stroke="#073856" stroke-width="12"/>
+    <path d="M38 44h25M38 44v25M146 44h-25M146 44v25M38 160h25M38 160v-25M146 160h-25M146 160v-25" fill="none" stroke="#58a936" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#073856">
+      <rect x="56" y="67" width="21" height="21"/>
+      <rect x="84" y="67" width="11" height="11"/>
+      <rect x="105" y="67" width="22" height="22"/>
+      <rect x="134" y="67" width="10" height="31"/>
+      <rect x="56" y="96" width="10" height="10"/>
+      <rect x="76" y="96" width="20" height="20"/>
+      <rect x="105" y="100" width="11" height="11"/>
+      <rect x="123" y="104" width="21" height="21"/>
+      <rect x="56" y="123" width="22" height="22"/>
+      <rect x="87" y="124" width="10" height="22"/>
+      <rect x="107" y="124" width="20" height="10"/>
+      <rect x="134" y="134" width="11" height="11"/>
+      <rect x="83" y="151" width="30" height="10"/>
+      <rect x="124" y="151" width="21" height="21"/>
+    </g>
+    <path d="M75 203c0-15 10-24 25-24s25 9 25 24" fill="#ffffff" stroke="#073856" stroke-width="9"/>
+  </g>
+
+  <text x="47" y="469" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800" fill="#58a936">Eco</text>
+  <text x="221" y="469" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800" fill="#073856">TiQ</text>
+</svg>
