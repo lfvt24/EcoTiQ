@@ -96,6 +96,8 @@
                     <div>
                         <label for="ruta" class="block text-sm font-bold text-slate-700 mb-2">Ruta</label>
                         <select id="ruta" name="ruta" required
+                                oninvalid="this.setCustomValidity('Seleccione una ruta de la lista')"
+                                oninput="this.setCustomValidity('')"
                                 class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100">
                             <option value="">Seleccione una ruta</option>
                             <option value="Trolebus" ${ruta == 'Trolebus' ? 'selected' : ''}>Trolebus</option>
@@ -104,9 +106,15 @@
                     </div>
 
                     <div>
-                        <label for="precio" class="block text-sm font-bold text-slate-700 mb-2">Precio</label>
-                        <input id="precio" name="precio" type="number" min="0.01" step="0.01" value="${empty precio ? '0.35' : precio}" required
-                               class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100">
+                        <label for="precio" class="block text-sm font-bold text-slate-700 mb-2">Tarifa</label>
+                        <select id="precio" name="precio" required
+                                oninvalid="this.setCustomValidity('Seleccione una tarifa de la lista')"
+                                oninput="this.setCustomValidity('')"
+                                class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-100">
+                            <option value="">Seleccione una tarifa</option>
+                            <option value="0.35" ${precio == '0.35' ? 'selected' : ''}>Tarifa Normal $0.35</option>
+                            <option value="0.17" ${precio == '0.17' ? 'selected' : ''}>Tarifa Reducida $0.17</option>
+                        </select>
                     </div>
                 </div>
 
