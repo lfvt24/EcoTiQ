@@ -7,6 +7,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.ecotiq.service.TicketVentanillaService;
 import org.ecotiq.service.dto.TicketVentaResultDto;
+import org.ecotiq.util.QrCodeGenerator;
 
 import java.io.IOException;
 import java.io.Serial;
@@ -45,6 +46,8 @@ public class VentaVentanillaServlet extends HttpServlet {
             if (resultado.isExitoso()) {
                 request.setAttribute("success", resultado.getMensaje());
                 request.setAttribute("ticket", resultado.getTicket());
+                request.setAttribute("qrCodeDataUri",
+                        QrCodeGenerator.generarDataUri(resultado.getTicket().getCodigoQr()));
             } else {
                 request.setAttribute("error", resultado.getMensaje());
                 conservarFormulario(request);

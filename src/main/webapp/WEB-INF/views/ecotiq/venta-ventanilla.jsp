@@ -23,6 +23,10 @@
             box-shadow: inset 0 0 0 1px #cbd5e1;
         }
 
+        .qr-image {
+            image-rendering: pixelated;
+        }
+
         @media print {
             .no-print {
                 display: none !important;
@@ -146,7 +150,9 @@
                         </div>
 
                         <div class="grid sm:grid-cols-[160px_1fr] gap-5 items-center">
-                            <div class="qr-preview w-40 h-40 rounded-lg"></div>
+                            <img src="${qrCodeDataUri}"
+                                 alt="Codigo QR ${ticket.codigoQr}"
+                                 class="qr-image w-40 h-40 rounded-lg border border-slate-200 bg-white p-2">
                             <div class="space-y-3">
                                 <div>
                                     <p class="text-xs text-slate-500 font-bold uppercase">Codigo QR</p>
